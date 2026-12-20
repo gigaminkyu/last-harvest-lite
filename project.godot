@@ -1,0 +1,34 @@
+; Last Harvest Lite — free Weather Director + HUD (MIT)
+config_version=5
+
+[application]
+
+config/name="Last Harvest Lite — Free Weather Director & HUD"
+config/description="Free MIT edition: Weather Director (7 profiles, post-FX shader, particles, roof masking) + 8 pixel HUD widgets."
+config/version="1.2"
+run/main_scene="res://lite_demo.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/icon="res://icon.png"
+
+[autoload]
+
+Weather="*res://addons/last_harvest/weather/weather_director.gd"
+
+[display]
+
+window/size/viewport_width=640
+window/size/viewport_height=360
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="viewport"
+window/stretch/aspect="keep"
+window/stretch/scale_mode="integer"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/canvas_textures/default_texture_filter=0
+environment/defaults/default_clear_color=Color(0.062, 0.043, 0.035, 1)
+2d/snap/snap_2d_transforms_to_pixel=true
+2d/snap/snap_2d_vertices_to_pixel=true

@@ -1,0 +1,1017 @@
+{
+ "version": 1,
+ "profiles": [
+  {
+   "id": "clear",
+   "name": "Clear Skies",
+   "short": "Clear",
+   "tagline": "A kind morning. The valley is green.",
+   "sky": "clear",
+   "hud_color": "#8ec6e0",
+   "transition_default": 5.0,
+   "sun": {
+    "x": 512,
+    "y": 58,
+    "scale": 1.0,
+    "color": [
+     255,
+     240,
+     196
+    ],
+    "alpha": 0.95,
+    "rays": 0.35
+   },
+   "clouds": {
+    "alpha": 0.9,
+    "speed": 5.0,
+    "color": [
+     255,
+     252,
+     244
+    ],
+    "ash_plume": 0.0
+   },
+   "layers": {
+    "blight": 0.0,
+    "water_level": 1.0,
+    "far_tint": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "near_tint": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "ground_tint": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "prop_tint": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "glow": 0.0,
+    "volcano_glow": 0.0
+   },
+   "particles": [
+    {
+     "kind": "pollen",
+     "count": 46,
+     "speed": 14,
+     "vx": 6,
+     "vy": -3,
+     "size": 1,
+     "length": 1,
+     "alpha": 0.9,
+     "wobble": 10,
+     "colors": [
+      [
+       252,
+       242,
+       200
+      ],
+      [
+       238,
+       220,
+       150
+      ],
+      [
+       255,
+       253,
+       246
+      ]
+     ],
+     "splash": false
+    }
+   ],
+   "shader": {
+    "tint": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "saturation": 1.08,
+    "contrast": 1.04,
+    "brightness": 1.02,
+    "grade_color": [
+     1.0,
+     0.94,
+     0.8
+    ],
+    "grade_amount": 0.08,
+    "vignette": 0.12,
+    "vignette_color": [
+     0.1,
+     0.08,
+     0.06
+    ],
+    "heat_haze": 0.0,
+    "fog_density": 0.0,
+    "fog_color": [
+     0.9,
+     0.88,
+     0.8
+    ],
+    "frost": 0.0,
+    "grain": 0.0,
+    "shelter_strength": 0.85
+   },
+   "scarcity": {
+    "water_evaporation": 0.0,
+    "water_gain": 0.0,
+    "water_contamination": 0.0,
+    "spoilage_multiplier": 1.0,
+    "health_delta": 0.0,
+    "morale_delta": 1.0,
+    "crop_damage": 0,
+    "crop_heal": 2.0,
+    "yield_multiplier": 1.1
+   },
+   "ambient": {
+    "track": "amb_wind",
+    "volume": 0.1,
+    "lightning": false
+   },
+   "warning": null
+  },
+  {
+   "id": "drought",
+   "name": "Drought",
+   "short": "Drought",
+   "tagline": "The rains never came. The earth cracks.",
+   "sky": "drought",
+   "hud_color": "#e0b468",
+   "transition_default": 6.0,
+   "sun": {
+    "x": 520,
+    "y": 54,
+    "scale": 1.22,
+    "color": [
+     255,
+     244,
+     210
+    ],
+    "alpha": 0.95,
+    "rays": 0.6
+   },
+   "clouds": {
+    "alpha": 0.12,
+    "speed": 3.0,
+    "color": [
+     244,
+     222,
+     170
+    ],
+    "ash_plume": 0.0
+   },
+   "layers": {
+    "blight": 0.72,
+    "water_level": 0.35,
+    "far_tint": [
+     1.0,
+     0.9,
+     0.74
+    ],
+    "near_tint": [
+     1.0,
+     0.9,
+     0.7
+    ],
+    "ground_tint": [
+     1.0,
+     0.92,
+     0.78
+    ],
+    "prop_tint": [
+     1.0,
+     0.93,
+     0.8
+    ],
+    "glow": 0.0,
+    "volcano_glow": 0.35
+   },
+   "particles": [
+    {
+     "kind": "dust",
+     "count": 70,
+     "speed": 22,
+     "vx": 18,
+     "vy": -2,
+     "size": 1,
+     "length": 1,
+     "alpha": 0.7,
+     "wobble": 8,
+     "colors": [
+      [
+       198,
+       166,
+       108
+      ],
+      [
+       226,
+       206,
+       166
+      ],
+      [
+       160,
+       128,
+       76
+      ]
+     ],
+     "splash": false
+    }
+   ],
+   "shader": {
+    "tint": [
+     1.0,
+     0.94,
+     0.82
+    ],
+    "saturation": 0.8,
+    "contrast": 1.06,
+    "brightness": 1.02,
+    "grade_color": [
+     0.95,
+     0.78,
+     0.48
+    ],
+    "grade_amount": 0.16,
+    "vignette": 0.32,
+    "vignette_color": [
+     0.3,
+     0.18,
+     0.08
+    ],
+    "heat_haze": 0.35,
+    "fog_density": 0.12,
+    "fog_color": [
+     0.86,
+     0.74,
+     0.5
+    ],
+    "frost": 0.0,
+    "grain": 0.05,
+    "shelter_strength": 0.8
+   },
+   "scarcity": {
+    "water_evaporation": 2.5,
+    "water_gain": 0.0,
+    "water_contamination": 0.0,
+    "spoilage_multiplier": 1.15,
+    "health_delta": -1.0,
+    "morale_delta": -2.0,
+    "crop_damage": 14,
+    "crop_heal": 0.0,
+    "yield_multiplier": 0.42
+   },
+   "ambient": {
+    "track": "amb_wind",
+    "volume": 0.3,
+    "lightning": false
+   },
+   "warning": "DROUGHT — the well is evaporating"
+  },
+  {
+   "id": "heatwave",
+   "name": "Heatwave",
+   "short": "Heatwave",
+   "tagline": "The air shimmers. Nothing should move.",
+   "sky": "drought",
+   "hud_color": "#f08a48",
+   "transition_default": 6.0,
+   "sun": {
+    "x": 516,
+    "y": 46,
+    "scale": 1.45,
+    "color": [
+     252,
+     200,
+     96
+    ],
+    "alpha": 1.0,
+    "rays": 0.9
+   },
+   "clouds": {
+    "alpha": 0.0,
+    "speed": 2.0,
+    "color": [
+     240,
+     180,
+     120
+    ],
+    "ash_plume": 0.0
+   },
+   "layers": {
+    "blight": 0.86,
+    "water_level": 0.18,
+    "far_tint": [
+     1.0,
+     0.78,
+     0.6
+    ],
+    "near_tint": [
+     1.0,
+     0.78,
+     0.56
+    ],
+    "ground_tint": [
+     1.0,
+     0.86,
+     0.7
+    ],
+    "prop_tint": [
+     1.0,
+     0.86,
+     0.7
+    ],
+    "glow": 0.0,
+    "volcano_glow": 0.5
+   },
+   "particles": [
+    {
+     "kind": "dust",
+     "count": 50,
+     "speed": 30,
+     "vx": 10,
+     "vy": -8,
+     "size": 1,
+     "length": 1,
+     "alpha": 0.6,
+     "wobble": 14,
+     "colors": [
+      [
+       252,
+       200,
+       96
+      ],
+      [
+       240,
+       168,
+       80
+      ],
+      [
+       226,
+       172,
+       128
+      ]
+     ],
+     "splash": false
+    },
+    {
+     "kind": "ember",
+     "count": 26,
+     "speed": 22,
+     "vx": 8,
+     "vy": -14,
+     "size": 1,
+     "length": 1,
+     "alpha": 0.95,
+     "wobble": 12,
+     "colors": [
+      [
+       232,
+       128,
+       40
+      ],
+      [
+       252,
+       200,
+       96
+      ]
+     ],
+     "splash": false
+    }
+   ],
+   "shader": {
+    "tint": [
+     1.04,
+     0.86,
+     0.72
+    ],
+    "saturation": 0.9,
+    "contrast": 1.08,
+    "brightness": 1.0,
+    "grade_color": [
+     1.0,
+     0.55,
+     0.25
+    ],
+    "grade_amount": 0.17,
+    "vignette": 0.44,
+    "vignette_color": [
+     0.42,
+     0.12,
+     0.05
+    ],
+    "heat_haze": 1.0,
+    "fog_density": 0.06,
+    "fog_color": [
+     0.9,
+     0.62,
+     0.36
+    ],
+    "frost": 0.0,
+    "grain": 0.06,
+    "shelter_strength": 0.85
+   },
+   "scarcity": {
+    "water_evaporation": 3.5,
+    "water_gain": 0.0,
+    "water_contamination": 0.0,
+    "spoilage_multiplier": 1.35,
+    "health_delta": -4.0,
+    "morale_delta": -3.0,
+    "crop_damage": 20,
+    "crop_heal": 0.0,
+    "yield_multiplier": 0.28
+   },
+   "ambient": {
+    "track": "amb_wind",
+    "volume": 0.12,
+    "lightning": false
+   },
+   "warning": "HEATWAVE — water boils off, health draining"
+  },
+  {
+   "id": "volcanic_ash",
+   "name": "Volcanic Ash",
+   "short": "Ashfall",
+   "tagline": "The mountain woke. Ash buries the fields.",
+   "sky": "ash",
+   "hud_color": "#a85a3a",
+   "transition_default": 8.0,
+   "sun": {
+    "x": 512,
+    "y": 84,
+    "scale": 0.8,
+    "color": [
+     190,
+     84,
+     46
+    ],
+    "alpha": 0.0,
+    "rays": 0.0
+   },
+   "clouds": {
+    "alpha": 1.0,
+    "speed": 9.0,
+    "color": [
+     84,
+     70,
+     72
+    ],
+    "ash_plume": 1.0
+   },
+   "layers": {
+    "blight": 0.92,
+    "water_level": 0.12,
+    "far_tint": [
+     0.72,
+     0.6,
+     0.62
+    ],
+    "near_tint": [
+     0.66,
+     0.56,
+     0.56
+    ],
+    "ground_tint": [
+     0.78,
+     0.7,
+     0.66
+    ],
+    "prop_tint": [
+     0.84,
+     0.76,
+     0.72
+    ],
+    "glow": 0.55,
+    "volcano_glow": 1.0
+   },
+   "particles": [
+    {
+     "kind": "ash",
+     "count": 260,
+     "speed": 38,
+     "vx": 14,
+     "vy": 22,
+     "size": 2,
+     "length": 1,
+     "alpha": 0.95,
+     "wobble": 12,
+     "colors": [
+      [
+       202,
+       196,
+       186
+      ],
+      [
+       152,
+       146,
+       138
+      ],
+      [
+       106,
+       99,
+       98
+      ],
+      [
+       226,
+       220,
+       210
+      ]
+     ],
+     "splash": false
+    },
+    {
+     "kind": "ember",
+     "count": 26,
+     "speed": 20,
+     "vx": 8,
+     "vy": 10,
+     "size": 1,
+     "length": 1,
+     "alpha": 0.95,
+     "wobble": 16,
+     "colors": [
+      [
+       222,
+       92,
+       38
+      ],
+      [
+       250,
+       172,
+       84
+      ]
+     ],
+     "splash": false
+    }
+   ],
+   "shader": {
+    "tint": [
+     0.95,
+     0.84,
+     0.8
+    ],
+    "saturation": 0.56,
+    "contrast": 1.06,
+    "brightness": 0.86,
+    "grade_color": [
+     0.55,
+     0.3,
+     0.25
+    ],
+    "grade_amount": 0.18,
+    "vignette": 0.56,
+    "vignette_color": [
+     0.12,
+     0.06,
+     0.05
+    ],
+    "heat_haze": 0.15,
+    "fog_density": 0.2,
+    "fog_color": [
+     0.45,
+     0.33,
+     0.3
+    ],
+    "frost": 0.0,
+    "grain": 0.14,
+    "shelter_strength": 0.9
+   },
+   "scarcity": {
+    "water_evaporation": 1.0,
+    "water_gain": 0.0,
+    "water_contamination": 0.35,
+    "spoilage_multiplier": 1.2,
+    "health_delta": -5.0,
+    "morale_delta": -4.0,
+    "crop_damage": 24,
+    "crop_heal": 0.0,
+    "yield_multiplier": 0.15
+   },
+   "ambient": {
+    "track": "amb_ash",
+    "volume": 0.5,
+    "lightning": false
+   },
+   "warning": "ASHFALL — crops choking, air is poison"
+  },
+  {
+   "id": "cold_snap",
+   "name": "Cold Snap",
+   "short": "Cold Snap",
+   "tagline": "Frost climbs in. The well is freezing.",
+   "sky": "cold",
+   "hud_color": "#a8c8e0",
+   "transition_default": 6.0,
+   "sun": {
+    "x": 498,
+    "y": 88,
+    "scale": 0.9,
+    "color": [
+     230,
+     240,
+     246
+    ],
+    "alpha": 0.5,
+    "rays": 0.15
+   },
+   "clouds": {
+    "alpha": 0.5,
+    "speed": 4.0,
+    "color": [
+     236,
+     242,
+     246
+    ],
+    "ash_plume": 0.0
+   },
+   "layers": {
+    "blight": 0.88,
+    "water_level": 0.2,
+    "far_tint": [
+     0.8,
+     0.88,
+     1.0
+    ],
+    "near_tint": [
+     0.8,
+     0.9,
+     1.0
+    ],
+    "ground_tint": [
+     0.88,
+     0.94,
+     1.0
+    ],
+    "prop_tint": [
+     0.88,
+     0.94,
+     1.0
+    ],
+    "glow": 0.35,
+    "volcano_glow": 0.15
+   },
+   "particles": [
+    {
+     "kind": "snow",
+     "count": 220,
+     "speed": 28,
+     "vx": 12,
+     "vy": 18,
+     "size": 2,
+     "length": 1,
+     "alpha": 0.9,
+     "wobble": 10,
+     "colors": [
+      [
+       255,
+       253,
+       246
+      ],
+      [
+       214,
+       232,
+       242
+      ],
+      [
+       160,
+       190,
+       214
+      ]
+     ],
+     "splash": false
+    }
+   ],
+   "shader": {
+    "tint": [
+     0.85,
+     0.94,
+     1.06
+    ],
+    "saturation": 0.72,
+    "contrast": 1.05,
+    "brightness": 0.98,
+    "grade_color": [
+     0.72,
+     0.85,
+     1.0
+    ],
+    "grade_amount": 0.15,
+    "vignette": 0.4,
+    "vignette_color": [
+     0.35,
+     0.5,
+     0.7
+    ],
+    "heat_haze": 0.0,
+    "fog_density": 0.12,
+    "fog_color": [
+     0.85,
+     0.9,
+     0.95
+    ],
+    "frost": 0.85,
+    "grain": 0.05,
+    "shelter_strength": 0.85
+   },
+   "scarcity": {
+    "water_evaporation": 0.0,
+    "water_gain": 1.0,
+    "water_contamination": 0.0,
+    "spoilage_multiplier": 0.85,
+    "health_delta": -3.0,
+    "morale_delta": -2.0,
+    "crop_damage": 18,
+    "crop_heal": 0.0,
+    "yield_multiplier": 0.2
+   },
+   "ambient": {
+    "track": "amb_frost",
+    "volume": 0.45,
+    "lightning": false
+   },
+   "warning": "COLD SNAP — frost is taking the fields"
+  },
+  {
+   "id": "storm",
+   "name": "Thunderstorm",
+   "short": "Storm",
+   "tagline": "Rain at last — and lightning with it.",
+   "sky": "storm",
+   "hud_color": "#7a86b8",
+   "transition_default": 5.0,
+   "sun": {
+    "x": 512,
+    "y": 60,
+    "scale": 0.9,
+    "color": [
+     160,
+     170,
+     200
+    ],
+    "alpha": 0.0,
+    "rays": 0.0
+   },
+   "clouds": {
+    "alpha": 1.0,
+    "speed": 18.0,
+    "color": [
+     74,
+     80,
+     98
+    ],
+    "ash_plume": 0.0
+   },
+   "layers": {
+    "blight": 0.72,
+    "water_level": 0.42,
+    "far_tint": [
+     0.6,
+     0.66,
+     0.82
+    ],
+    "near_tint": [
+     0.58,
+     0.64,
+     0.8
+    ],
+    "ground_tint": [
+     0.78,
+     0.84,
+     0.96
+    ],
+    "prop_tint": [
+     0.78,
+     0.82,
+     0.94
+    ],
+    "glow": 0.65,
+    "volcano_glow": 0.1
+   },
+   "particles": [
+    {
+     "kind": "rain",
+     "count": 320,
+     "speed": 430,
+     "vx": 110,
+     "vy": 0,
+     "size": 1,
+     "length": 8,
+     "alpha": 0.9,
+     "wobble": 0,
+     "colors": [
+      [
+       200,
+       222,
+       240
+      ],
+      [
+       146,
+       188,
+       226
+      ],
+      [
+       250,
+       244,
+       224
+      ]
+     ],
+     "splash": true
+    }
+   ],
+   "shader": {
+    "tint": [
+     0.74,
+     0.8,
+     0.94
+    ],
+    "saturation": 0.7,
+    "contrast": 1.08,
+    "brightness": 0.8,
+    "grade_color": [
+     0.3,
+     0.38,
+     0.52
+    ],
+    "grade_amount": 0.14,
+    "vignette": 0.5,
+    "vignette_color": [
+     0.05,
+     0.06,
+     0.1
+    ],
+    "heat_haze": 0.0,
+    "fog_density": 0.16,
+    "fog_color": [
+     0.5,
+     0.55,
+     0.62
+    ],
+    "frost": 0.0,
+    "grain": 0.06,
+    "shelter_strength": 0.95
+   },
+   "scarcity": {
+    "water_evaporation": 0.0,
+    "water_gain": 16.0,
+    "water_contamination": 0.1,
+    "spoilage_multiplier": 1.05,
+    "health_delta": -2.0,
+    "morale_delta": -2.0,
+    "crop_damage": 8,
+    "crop_heal": 0.0,
+    "yield_multiplier": 0.55
+   },
+   "ambient": {
+    "track": "amb_rain",
+    "volume": 0.6,
+    "lightning": true
+   },
+   "warning": "STORM — rain refills the well, lightning strikes"
+  },
+  {
+   "id": "recovery",
+   "name": "Recovery",
+   "short": "Recovery",
+   "tagline": "The ash settles. Green pushes through.",
+   "sky": "recovery",
+   "hud_color": "#e8c88a",
+   "transition_default": 8.0,
+   "sun": {
+    "x": 500,
+    "y": 72,
+    "scale": 1.12,
+    "color": [
+     252,
+     220,
+     150
+    ],
+    "alpha": 0.9,
+    "rays": 0.5
+   },
+   "clouds": {
+    "alpha": 0.7,
+    "speed": 5.0,
+    "color": [
+     252,
+     232,
+     214
+    ],
+    "ash_plume": 0.15
+   },
+   "layers": {
+    "blight": 0.2,
+    "water_level": 0.68,
+    "far_tint": [
+     0.96,
+     0.94,
+     0.98
+    ],
+    "near_tint": [
+     0.94,
+     0.98,
+     0.92
+    ],
+    "ground_tint": [
+     1.0,
+     0.98,
+     0.92
+    ],
+    "prop_tint": [
+     1.0,
+     0.98,
+     0.94
+    ],
+    "glow": 0.25,
+    "volcano_glow": 0.3
+   },
+   "particles": [
+    {
+     "kind": "pollen",
+     "count": 60,
+     "speed": 16,
+     "vx": 8,
+     "vy": -5,
+     "size": 1,
+     "length": 1,
+     "alpha": 0.95,
+     "wobble": 12,
+     "colors": [
+      [
+       252,
+       226,
+       150
+      ],
+      [
+       250,
+       242,
+       218
+      ],
+      [
+       172,
+       204,
+       122
+      ]
+     ],
+     "splash": false
+    }
+   ],
+   "shader": {
+    "tint": [
+     1.02,
+     0.99,
+     0.92
+    ],
+    "saturation": 1.04,
+    "contrast": 1.02,
+    "brightness": 1.04,
+    "grade_color": [
+     1.0,
+     0.86,
+     0.62
+    ],
+    "grade_amount": 0.12,
+    "vignette": 0.18,
+    "vignette_color": [
+     0.2,
+     0.14,
+     0.08
+    ],
+    "heat_haze": 0.0,
+    "fog_density": 0.05,
+    "fog_color": [
+     0.92,
+     0.86,
+     0.74
+    ],
+    "frost": 0.0,
+    "grain": 0.0,
+    "shelter_strength": 0.85
+   },
+   "scarcity": {
+    "water_evaporation": 0.0,
+    "water_gain": 4.0,
+    "water_contamination": 0.0,
+    "spoilage_multiplier": 1.0,
+    "health_delta": 2.0,
+    "morale_delta": 4.0,
+    "crop_damage": 0,
+    "crop_heal": 8.0,
+    "yield_multiplier": 1.25
+   },
+   "ambient": {
+    "track": "amb_wind",
+    "volume": 0.15,
+    "lightning": false
+   },
+   "warning": null
+  }
+ ]
+}
