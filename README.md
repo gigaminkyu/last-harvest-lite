@@ -1,6 +1,6 @@
 # Last Harvest Lite — Free Weather Director + Pixel HUD (MIT)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE.txt)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Godot 4.3](https://img.shields.io/badge/Godot-4.3-478cbf?logo=godotengine&logoColor=white)](https://godotengine.org/)
 [![headless checks 27/27](https://img.shields.io/badge/checks-27%2F27%20pass-brightgreen)](tests/lite_smoke.tscn)
 
@@ -23,7 +23,7 @@ Weather.transition_to("volcanic_ash", 8.0)
 Lite gives you the **Weather Director core** — 7 weather profiles, the full post-FX shader (heat haze, fog, frost, ash grain, vignette, lightning flash, under-roof shelter mask), the pixel particle field (rain + splashes, snow, ash, sand, dust, embers), roof masking, and **all 8 pixel HUD widgets** with sample data. What's missing is the Scarcity Systems layer and the 7-day playable demo — those live in the paid kit.
 
 - Engine: **Godot 4.3** (GL Compatibility / WebGL2-safe, pure GDScript, no plugins)
-- License: **MIT** (see `LICENSE.txt`) — use it almost any way you like, including in commercial games and modified redistribution.
+- License: **MIT** (see `LICENSE`) — use it almost any way you like, including in commercial games and modified redistribution.
 - Checks: `tests/lite_smoke.tscn` — **27/27 PASS** headless
 - Version: **1.2.0** (2026-12-19) — self-contained addon folder + upgrade strip
 
@@ -170,7 +170,7 @@ last-harvest-lite/            (repo root = Godot 4.3 project)
 ├─ art/                     sky/ terrain/ houses/ ui/logo_title.png (demo scene only)
 ├─ docs/                    screenshots used in this README
 ├─ tests/lite_smoke.gd/.tscn    27 headless checks
-├─ LICENSE.txt              MIT
+├─ LICENSE                  MIT
 └─ README.md
 ```
 

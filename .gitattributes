@@ -1,0 +1,4 @@
+# Godot Asset Library: keep repo-only docs out of the asset ZIP
+docs/ export-ignore
+.gitattributes export-ignore
+.gitignore export-ignore
