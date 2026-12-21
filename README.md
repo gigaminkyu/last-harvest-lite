@@ -8,11 +8,15 @@
 
 A Godot 4.3 **weather system** kit for 2D pixel-art survival / cozy games: one line changes the sky, the post-FX shader, the particle field and the roof mask.
 
+![Last Harvest Lite demo — Clear → Thunderstorm → Cold snap → Volcanic ash → Clear](docs/weather_transition.gif)
+
+*The Lite demo (`lite_demo.tscn`, 640×360) going Clear → Thunderstorm → Cold snap → Volcanic ash → Clear with the 8 HUD widgets on. Every change is one real `Weather.transition_to(id, 2.5)` call.*
+
 | Clear | Thunderstorm | Cold snap |
 |---|---|---|
 | ![Clear skies](docs/clear.png) | ![Thunderstorm](docs/thunderstorm.png) | ![Cold snap](docs/cold_snap.png) |
 
-*Screenshots: the Lite demo scene (`lite_demo.tscn`, 640×360 pixel world rendered at 1920×1080), HUD hidden.*
+*Screenshots: the same Lite demo scene with the HUD hidden.*
 
 One line changes the sky:
 
@@ -29,11 +33,18 @@ Lite gives you the **Weather Director core** — 7 weather profiles, the full po
 
 ---
 
-## 30-second quickstart (your own project)
+## 1-folder drop-in install (your own project)
 
-**1 — Copy one folder.** `addons/last_harvest/` into your project's `addons/` folder (code + `data/weather_profiles.json` + HUD art/fonts all inside it).
-**2 — Enable the plugin** *Last Harvest - Weather Director* (Project Settings → Plugins) — it adds the `Weather` autoload for you. Manual: add `Weather="*res://addons/last_harvest/weather/weather_director.gd"` to `[autoload]`.
-**3 — Paste:**
+Everything lives inside **one folder**: `addons/last_harvest/`.
+
+**1 — Copy the folder.** Copy `addons/last_harvest/` into your project's `addons/` folder.
+Code, `data/weather_profiles.json`, HUD art and fonts are all inside it — nothing else to copy.
+
+**2 — Enable the plugin.** Project → Project Settings → Plugins → **Last Harvest - Weather Director** → *Enable*.
+The plugin registers the `Weather` autoload for you. Manual alternative: add
+`Weather="*res://addons/last_harvest/weather/weather_director.gd"` under `[autoload]` in `project.godot`.
+
+**3 — Paste four lines:**
 
 ```gdscript
 var rig := LHWeatherRig.new(); add_child(rig)
@@ -41,6 +52,8 @@ rig.world.add_child(your_scene)
 Weather.bind_rig(rig)
 Weather.transition_to("drought", 8.0)
 ```
+
+That's the whole install — no other files to move and no scene edits.
 
 ### Try the shipped demo
 
@@ -62,41 +75,30 @@ godot --headless --path . res://tests/lite_smoke.tscn
 
 ---
 
-## Lite vs Full kit — what the paid upgrade adds
+## Lite vs Full Kit — upgrade comparison
 
-| | Lite (free, MIT) | **Full Kit** ($19.99 → **$14.99** launch sale) |
+| | **Lite** — free, MIT | **Full Kit** — $19.99 → **$14.99** launch sale |
 |---|---|---|
 | Weather Director core (`transition_to`, blending, signals) | ✓ | ✓ |
-| Weather profiles | 7 | **10** (+ Yellow Dust, Acid Rain, Fog) |
-| Post-FX shader, pixel particles, roof masking, `LHWeatherRig` | ✓ | ✓ |
-| 8 pixel HUD widgets | ✓ (sample data) | ✓ (wired to live systems) |
+| Weather profiles | **7** — Clear, Drought, Heatwave, Volcanic Ash, Cold Snap, Storm, Recovery | **10** — adds Yellow Dust, Acid Rain, Fog |
+| Post-FX shader (heat haze, fog, frost, grain, vignette, lightning flash, under-roof shelter mask) | ✓ | ✓ |
+| Pixel particles (rain + splashes, snow, ash, sand, dust, embers) with roof masking | ✓ | ✓ |
+| `LHWeatherRig` + roof zones | ✓ | ✓ |
+| 8 pixel HUD widgets (`ration_stubs`, `calendar_widget`, `spoilage_bar`, `water_gauge`, `wellbeing_widget`, `weather_badge`, `warning_toast`, `balance_panel`) | ✓ — sample data | ✓ — wired to live systems |
 | **Scarcity Systems** — food spoilage, water rationing, crop failure, morale/health, 6 crisis events, S–F ending grades, versioned saves | — | ✓ |
-| **7-day playable demo** (intro collapse → 3 choices/day → Harvest Report) + 19 audio files (2 BGM, 4 ambience, 13 SFX) | — | ✓ |
-| Full diorama art (73 PNGs, 27 icons) | subset | ✓ |
-| Docs: ARCHITECTURE, CUSTOMIZE (3 walkthroughs) + 181 checks | Lite README + 27 checks | ✓ |
-| 30-second quickstart example scene | (this README) | ✓ `examples/quickstart/` |
+| **7-day playable demo** (intro collapse → 3 choices/day → Harvest Report) | — | ✓ |
+| Full diorama art (73 PNGs, 27 icons) + 19 audio files (2 BGM, 4 ambience, 13 SFX) | subset — sky/ground/house + HUD art | ✓ |
+| Docs & tests | README + 27 headless checks | ARCHITECTURE, CUSTOMIZE (3 walkthroughs) + 181 headless checks |
+| 30-second quickstart example scene | (this README) | ✓ — `examples/quickstart/` |
 
-**Upgrade:** https://gingko-assets.itch.io/last-harvest-godot4-kit (launch sale **$14.99** with the sale, or `LAUNCH25` on Gumroad: https://lostblood.gumroad.com/l/last-harvest-godot4-kit) · 7-day live demo: https://gigaminkyu.github.io/portfolio/last-harvest-demo/
+**Get the Full Kit**
+
+- **itch.io** — https://gingko-assets.itch.io/last-harvest-godot4-kit — **$14.99** launch sale (25% off $19.99, until Jan 1, 2027)
+- **Gumroad** — https://lostblood.gumroad.com/l/last-harvest-godot4-kit — $19.99, or **$14.99** with code `LAUNCH25`
+- **Live 7-day demo (browser)** — https://gigaminkyu.github.io/portfolio/last-harvest-demo/
+- **Lite on itch.io** — https://gingko-assets.itch.io/last-harvest-lite
 
 **Upgrading from Lite is a copy:** buy the Full Kit, copy its `addons/last_harvest/` over your Lite copy (same folder name, same `Weather.*` API — nothing you wrote breaks), then use `LHScarcityDirector`, the 3 extra profiles and the 7-day demo.
-
----
-
-## What's in Lite
-
-| | Lite (free, MIT) | Full Kit ($19.99) |
-|---|---|---|
-| Weather Director core (`transition_to`, blending, signals) | ✓ | ✓ |
-| Weather profiles | **7** (Clear, Drought, Heatwave, Volcanic Ash, Cold Snap, Storm, Recovery) | **10** (+ Yellow Dust, Acid Rain, Fog) |
-| Post-FX shader (all parameters incl. heat haze / fog / frost / roof mask) | ✓ | ✓ |
-| Pixel particles (rain, snow, ash, sand, dust, embers — with roof blocking & splashes) | ✓ | ✓ |
-| 8 pixel HUD widgets (`ration_stubs`, `calendar_widget`, `spoilage_bar`, `water_gauge`, `wellbeing_widget`, `weather_badge`, `warning_toast`, `balance_panel`) | ✓ (sample data) | ✓ (wired to live systems) |
-| Scarcity Systems (food spoilage, water, crops, morale/health, 6 crisis events, ending grades, saves) | — | ✓ |
-| 7-day playable demo (intro collapse → 3 choices/day → Harvest Report) + audio | — | ✓ |
-| Full diorama art (73 PNGs, 27 icons) + 19 audio files | subset (sky/ground/house + HUD) | ✓ |
-| Docs: ARCHITECTURE, CUSTOMIZE (3 walkthroughs), 181 checks | — | ✓ |
-
-**Get the full kit:** https://gingko-assets.itch.io/last-harvest-godot4-kit · Demo: https://gigaminkyu.github.io/portfolio/last-harvest-demo/
 
 ---
 
@@ -168,7 +170,7 @@ last-harvest-lite/            (repo root = Godot 4.3 project)
 │  ├─ ui/                   ui_kit.gd + 8 HUD widgets · art/ (fonts OFL, 9-slice panels, icons)
 │  └─ data/weather_profiles.json   7 profiles
 ├─ art/                     sky/ terrain/ houses/ ui/logo_title.png (demo scene only)
-├─ docs/                    screenshots used in this README
+├─ docs/                    preview GIF + screenshots used in this README
 ├─ tests/lite_smoke.gd/.tscn    27 headless checks
 ├─ LICENSE                  MIT
 └─ README.md
